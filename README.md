@@ -12,8 +12,7 @@ explorando o impacto de cada preditor e avaliando o desempenho do modelo com mé
 
 Os arquivos `.csv` utilizados estão presentes no repositório:
 
-- `dataset.csv` — dados com informações de vendas e variáveis explicativas
-
+- `dataset.csv` — dados com informações de valores e características de alguns imóveis.
 ## 🔎 Etapas desenvolvidas
 
 ### 📈 Modelo de Regressão com `dataset.csv`
